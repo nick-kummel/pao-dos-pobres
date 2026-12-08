@@ -82,7 +82,7 @@ quem assinou qual contrato e quem TEM uma arma.
 > Em projetos de verdade, o arquivo tem só o nome da classe (`Livro.php`).
 > Os números estão aqui apenas para mostrar a ordem de estudo.
 
-## Preparando o ambiente
+## Preparando o ambiente.
 
 ### 1. XAMPP
 
